@@ -1,0 +1,216 @@
+<div className={`${style.appUi} ${style.leftUi}`}>
+            <div className={style.header}>
+                <div className={style.discover}>Discover</div>
+                <div className={style.menuLine}></div>
+            </div>
+            
+            <div className={style.leftMenuBar}>
+                <div className={style.playlist}>
+                    <div className={style.playlistIcon}>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29">
+                            <g
+                            fill="#FFF"
+                            fill-rule="evenodd"
+                            stroke="#10335C"
+                            stroke-width="3"
+                            >
+                            <rect width="21" height="21" x="7" y="7" rx="5" />
+                            <rect width="21" height="21" x="1" y="1" rx="5" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div className={style.urPlaylist}>Your playlist</div>
+                </div>
+                <div className={style.likeRecent}>
+                    {/* <div className={`${style.urPlaylist} ${recent}`}>Recent</div> */}
+                    <div className={style.recentDetail}></div>
+                    {/* <div className={`${style.urPlaylist} ${like}`}>Like</div> */}
+                </div>
+            </div>
+            
+            <div className={style.albumImg}>
+                <div className={style.relax}>Relax</div>
+                <button className={`${style.btn} ${style.playPause}`}>
+                    <div className={style.iconContainer}>
+                    <div className="icon play">
+                        <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 308.838 308.838"
+                        >
+                        <path
+                            fill="#063064"
+                            d="M269.394 139.638c-.4-.8-.8-1.2-1.2-1.6-.8-1.2-1.6-2-2.8-3.2-1.2-1.2-2.8-2.4-4-3.2l-91.6-63.2-92-63.6c-6-4.4-13.6-5.6-20.4-4.4s-13.2 5.2-17.2 11.2c-1.6 2.4-2.8 4.8-3.6 7.2-.8 2-1.2 4-1.2 6.4v256.4c0 7.6 3.2 14.4 8 19.2 4.4 4.8 11.2 8 18.8 8 3.2 0 6.4-.4 9.2-1.6 2.8-.8 5.2-2.4 7.6-4.4l90.8-62.8 91.2-63.2c.4-.4 1.2-.8 1.6-1.2 5.6-4.4 9.2-10.4 10.4-16.8 1.2-6.4 0-13.6-3.6-19.2zm-20 20.4l-92 63.6-90.4 62.4c-.4 0-.8.4-.8.4-.4.4-1.2.8-2 1.2-.8.4-1.2.4-2 .4-1.6 0-3.2-.8-4.4-1.6-1.2-1.2-1.6-2.8-1.6-4.4v-127.6h-.4v-126-1.6c0-.4 0-.8.4-1.2 0-.4.4-.8.4-1.2.4-.4.4-.4.4-.8.8-1.2 2.4-2 3.6-2 1.6-.4 2.8 0 4.4.8.4.4.8.4 1.2.8l91.2 63.2 91.6 63.2c.4.4.8.4.8.8.4.4.4.8.8.8.8 1.6 1.2 3.2 1.2 4.8-.4 1.6-1.2 3.2-2.4 4z"
+                            className="active-path"
+                            data-old_color="#000000"
+                            data-original="#000000"
+                        />
+                        </svg>
+                    </div>
+                    </div>
+                    <div className={style.iconContainer}>
+                    <div className="icon pause">
+                        <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 493.528 493.528"
+                        >
+                        <path
+                            fill="#063064"
+                            d="M178.064 0L166.04.248c-14.876 0-27.236 12.112-27.236 26.992v439.664c0 14.876 13.396 26.624 28.272 26.624h.084l10.976-.072c14.892 0 26.22-11.92 26.22-26.808V26.996C204.352 12.116 193.028 0 178.064 0zM328.584 0l-12.092.248c-14.88 0-27.3 12.112-27.3 26.992v439.664c0 14.876 13.708 26.624 28.58 26.624h.084l10.816-.072c14.88 0 26.052-11.92 26.052-26.808V26.996C354.72 12.116 343.548 0 328.584 0z"
+                            className="active-path"
+                            data-old_color="#000000"
+                            data-original="#000000"
+                        />
+                        </svg>
+                    </div>
+                    </div>
+                </button>
+            </div>
+            
+            <div className={style.flowersImg}></div>
+            
+            <div className={style.musicList}>
+                <div className={style.song}>
+                    <div className={style.songImg}>
+                        <img src="https://images.unsplash.com/photo-1574281183650-14db8f28c259?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=934&q=80" />
+                    </div>
+                    <div className={style.songDetail}>
+                        <div className={style.songName}>Sunset</div>
+                        <div className={style.artist}>The xx</div>
+                    </div>
+                </div>
+                <div className={style.song}>
+                    <div className={style.songImg}>
+                        <img src="https://images.unsplash.com/photo-1496324839965-d6281225d8eb?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=3300&q=80" />
+                    </div>
+                        <div className={style.songDetail}>
+                        <div className={style.songName}>The pursuit of happiness</div>
+                        <div className={style.artist}>Beyries</div>
+                    </div>
+                </div>
+                <div className={style.song}>
+                    <div className={style.songImg}>
+                        <img src="https://images.unsplash.com/photo-1506079619863-0bf287d459e8?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=800&q=60" />
+                    </div>
+                        <div className={style.songDetail}>
+                        <div className={style.songName}>Run</div>
+                        <div className={style.artist}>Daughter</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div className={style.playerBg}>
+                <button className={`${style.btn} ${style.playPause}`}>
+                    <div className={style.iconContainer}>
+                        <div className="icon play small-play">
+                            <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 308.838 308.838"
+                            >
+                            <path
+                                fill="#063064"
+                                d="M269.394 139.638c-.4-.8-.8-1.2-1.2-1.6-.8-1.2-1.6-2-2.8-3.2-1.2-1.2-2.8-2.4-4-3.2l-91.6-63.2-92-63.6c-6-4.4-13.6-5.6-20.4-4.4s-13.2 5.2-17.2 11.2c-1.6 2.4-2.8 4.8-3.6 7.2-.8 2-1.2 4-1.2 6.4v256.4c0 7.6 3.2 14.4 8 19.2 4.4 4.8 11.2 8 18.8 8 3.2 0 6.4-.4 9.2-1.6 2.8-.8 5.2-2.4 7.6-4.4l90.8-62.8 91.2-63.2c.4-.4 1.2-.8 1.6-1.2 5.6-4.4 9.2-10.4 10.4-16.8 1.2-6.4 0-13.6-3.6-19.2zm-20 20.4l-92 63.6-90.4 62.4c-.4 0-.8.4-.8.4-.4.4-1.2.8-2 1.2-.8.4-1.2.4-2 .4-1.6 0-3.2-.8-4.4-1.6-1.2-1.2-1.6-2.8-1.6-4.4v-127.6h-.4v-126-1.6c0-.4 0-.8.4-1.2 0-.4.4-.8.4-1.2.4-.4.4-.4.4-.8.8-1.2 2.4-2 3.6-2 1.6-.4 2.8 0 4.4.8.4.4.8.4 1.2.8l91.2 63.2 91.6 63.2c.4.4.8.4.8.8.4.4.4.8.8.8.8 1.6 1.2 3.2 1.2 4.8-.4 1.6-1.2 3.2-2.4 4z"
+                                className={style.activePath}
+                                data-old_color="#000000"
+                                data-original="#000000"
+                            />
+                            </svg>
+                        </div>
+                    </div>
+                    <div className={style.iconContainer}>
+                        <div className="icon pause small-pause">
+                            <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 493.528 493.528"
+                            >
+                            <path
+                                fill="#063064"
+                                d="M178.064 0L166.04.248c-14.876 0-27.236 12.112-27.236 26.992v439.664c0 14.876 13.396 26.624 28.272 26.624h.084l10.976-.072c14.892 0 26.22-11.92 26.22-26.808V26.996C204.352 12.116 193.028 0 178.064 0zM328.584 0l-12.092.248c-14.88 0-27.3 12.112-27.3 26.992v439.664c0 14.876 13.708 26.624 28.58 26.624h.084l10.816-.072c14.88 0 26.052-11.92 26.052-26.808V26.996C354.72 12.116 343.548 0 328.584 0z"
+                                className={style.activePath}
+                                data-old_color="#000000"
+                                data-original="#000000"
+                            />
+                            </svg>
+                        </div>
+                    </div>
+                </button>
+            </div>
+            
+            <div className={style.playerInfo}>
+                <div className={style.playerCover}>
+                    <img src="https://images.unsplash.com/photo-1521133573892-e44906baee46?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=934&q=80" />
+                    <div className={style.pointer}></div>
+                </div>
+                <div className={style.songDetail}>
+                    <div className={style.songName}>Tearing Me up</div>
+                    <div className={`${style.artist} ${style.playArtist}`}>
+                        Bob Moses
+                    </div>
+                </div>
+                <svg
+                    fill="none"
+                    stroke="#063064"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    className="blue-heart"
+                    viewBox="0 0 24 24"
+                >
+                    <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                </svg>
+            </div>
+            
+            <div className={style.nav}>
+                <div className={style.navFirst}>
+                    <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    className="feather feather-home"
+                    viewBox="0 0 24 24"
+                    >
+                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                    </svg>
+                    <svg
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    className="css-i6dzq1"
+                    viewBox="0 0 24 24"
+                    >
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                    <svg
+                    style="width: 15px; height: 15px;"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 29 29"
+                    >
+                    <g
+                        fill="#FFF"
+                        fill-rule="evenodd"
+                        stroke="currentColor"
+                        stroke-width="3"
+                    >
+                        <rect width="21" height="21" x="7" y="7" rx="5" />
+                        <rect width="21" height="21" x="1" y="1" rx="5" />
+                    </g>
+                    </svg>
+                    <svg
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    className="css-i6dzq1"
+                    viewBox="0 0 24 24"
+                    >
+                    <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
