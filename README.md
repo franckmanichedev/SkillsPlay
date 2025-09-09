@@ -22,5 +22,10 @@ SkillsPlay est une application web moderne qui reproduit l'interface de YouTube 
 
 1. Cloner le dépôt :
 ```bash
-git clone https://github.com/votre-username/SkillsPlay.git
+git clone https://github.com/franckmanichedev/SkillsPlay.git
 cd SkillsPlay
+
+[![React](https://img.shields.io/badge/React-18.2.0-blue.svg)](https://reactjs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub issues](https://img.shields.io/github/issues/franckmanichedev/SkillsPlay)](https://github.com/franckmanichedev/SkillsPlay/issues)
+[![GitHub stars](https://img.shields.io/github/stars/franckmanichedev/SkillsPlay)](https://github.com/franckmanichedev/SkillsPlay/stargazers)

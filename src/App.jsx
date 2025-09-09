@@ -1,7 +1,7 @@
 // App.jsx
 import { useState, useEffect } from 'react';
 import { AudioList } from './components/audioList/audioList';
-import { YouTubePlayer } from './components/YouTubePlayer/YouTubePlayer';
+import { YouTubePlayer } from './components/youTubePlayer/YouTubePlayer';
 import { useAudioContext } from './context/audioContext';
 import { tracks } from './components/data/tracksData';
 import './App.css';

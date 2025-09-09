@@ -1,0 +1,41 @@
+SkillsPlay/
+├── public/
+│   ├── audio/
+│   │   ├── song-1.mp3
+│   │   ├── song-2.mp3
+│   │   └── ...
+│   ├── videos/
+│   │   ├── video-1.mp4
+│   │   ├── video-2.mp4
+│   │   └── ...
+│   └── images/
+│       ├── covers/
+│       │   ├── img-1.jpg
+│       │   ├── vid-1.jpg
+│       │   └── ...
+│       └── icons/
+│           ├── play-fill.svg
+│           ├── pause-fill.svg
+│           └── ...
+├── src/
+│   ├── components/
+│   │   ├── audioList/
+│   │   │   ├── audioList.jsx
+│   │   │   └── audioList.module.css
+│   │   ├── YouTubePlayer/
+│   │   │   ├── YouTubePlayer.jsx
+│   │   │   └── YouTubePlayer.module.css
+│   │   └── ...
+│   ├── context/
+│   │   └── audioContext.jsx
+│   ├── data/
+│   │   └── tracksData.js
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+├── .gitignore
+└── README.md
